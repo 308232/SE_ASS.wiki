@@ -1,0 +1,2 @@
+The program has a username and password used in order to log in. After logged into the program depending on the username different rights are assigned to different users. in order to move around the program the navigation buttons on the forms are used. entering dates and times must follow the showed syntax for entering this data. Few limitation are added when inputting delivery times as they can be done only between 8:30 and 16:30. 
+The project is not finished as the reason why one of the buttons does not work. 
